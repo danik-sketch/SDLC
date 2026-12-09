@@ -1,52 +1,52 @@
 <mxfile host="Electron" agent="Claude">
   <diagram id="usecase-overview" name="Use Case">
-    <mxGraphModel dx="1640" dy="1147" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1640" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="UC-07" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-07 Воспроизведение" vertex="1">
+        <mxCell id="UC-07" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-07 Воспроизведение" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="70" as="geometry" />
         </mxCell>
-        <mxCell id="UC-01" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-01 Параметры синтеза" vertex="1">
+        <mxCell id="UC-01" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-01 Параметры синтеза" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="132" as="geometry" />
         </mxCell>
-        <mxCell id="UC-02" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-02 Эффекты" vertex="1">
+        <mxCell id="UC-02" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-02 Эффекты" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="194" as="geometry" />
         </mxCell>
-        <mxCell id="UC-03" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-03 Огибающая ADSR" vertex="1">
+        <mxCell id="UC-03" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-03 Огибающая ADSR" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="256" as="geometry" />
         </mxCell>
-        <mxCell id="UC-05" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-05 Генерация и мутация" vertex="1">
+        <mxCell id="UC-05" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-05 Генерация и мутация" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="318" as="geometry" />
         </mxCell>
-        <mxCell id="UC-06" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-06 Пользовательские пресеты" vertex="1">
+        <mxCell id="UC-06" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-06 Пользовательские пресеты" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="380" as="geometry" />
         </mxCell>
-        <mxCell id="UC-04" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-04 Встроенный пресет" vertex="1">
+        <mxCell id="UC-04" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-04 Встроенный пресет" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="442" as="geometry" />
         </mxCell>
-        <mxCell id="UC-08" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-08 Форма волны" vertex="1">
+        <mxCell id="UC-08" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-08 Форма волны" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="504" as="geometry" />
         </mxCell>
-        <mxCell id="UC-14" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-14 Отменить / повторить" vertex="1">
+        <mxCell id="UC-14" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-14 Отменить / повторить" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="566" as="geometry" />
         </mxCell>
-        <mxCell id="UC-15" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-15 Завершить работу приложения" vertex="1">
+        <mxCell id="UC-15" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-15 Завершить работу приложения" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="628" as="geometry" />
         </mxCell>
-        <mxCell id="UC-09" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-09 Сохранить параметры в JSON" vertex="1">
+        <mxCell id="UC-09" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-09 Сохранить параметры в JSON" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="690" as="geometry" />
         </mxCell>
-        <mxCell id="UC-10" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-10 Загрузить параметры из JSON" vertex="1">
+        <mxCell id="UC-10" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-10 Загрузить параметры из JSON" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="752" as="geometry" />
         </mxCell>
-        <mxCell id="UC-11" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-11 Экспорт WAV" vertex="1">
+        <mxCell id="UC-11" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-11 Экспорт WAV" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="814" as="geometry" />
         </mxCell>
-        <mxCell id="UC-12" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-12 Экспорт N вариаций" vertex="1">
+        <mxCell id="UC-12" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-12 Экспорт N вариаций" vertex="1">
           <mxGeometry height="50" width="270" x="220" y="906" as="geometry" />
         </mxCell>
-        <mxCell id="UC-13" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#F5F5F5;" value="UC-13 Проверить введённые данные" vertex="1">
+        <mxCell id="UC-13" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=none;" value="UC-13 Проверить введённые данные" vertex="1">
           <mxGeometry height="64" width="220" x="580" y="249" as="geometry" />
         </mxCell>
         <mxCell id="User" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#333333;" value="Пользователь" vertex="1">

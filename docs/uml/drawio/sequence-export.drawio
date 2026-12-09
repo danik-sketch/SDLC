@@ -1,25 +1,25 @@
 <mxfile host="Electron" agent="Claude">
   <diagram id="sequence-export" name="Sequence">
-    <mxGraphModel dx="1640" dy="1147" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1350" pageHeight="1050" math="0" shadow="0">
+    <mxGraphModel dx="1640" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1350" pageHeight="1050" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="U" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#333333;" value="Пользователь" vertex="1">
           <mxGeometry height="56" width="30" x="95" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="VM" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=#F5F5F5;whiteSpace=wrap;html=1;" value="MainViewModel" vertex="1">
+        <mxCell id="VM" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=none;whiteSpace=wrap;html=1;" value="MainViewModel" vertex="1">
           <mxGeometry height="40" width="150" x="265" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="V" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=#F5F5F5;whiteSpace=wrap;html=1;" value="ParameterValidator" vertex="1">
+        <mxCell id="V" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=none;whiteSpace=wrap;html=1;" value="ParameterValidator" vertex="1">
           <mxGeometry height="40" width="150" x="505" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="S" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=#F5F5F5;whiteSpace=wrap;html=1;" value="ISynthesizer" vertex="1">
+        <mxCell id="S" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=none;whiteSpace=wrap;html=1;" value="ISynthesizer" vertex="1">
           <mxGeometry height="40" width="150" x="745" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="W" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=#F5F5F5;whiteSpace=wrap;html=1;" value="IWavExporter" vertex="1">
+        <mxCell id="W" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=none;whiteSpace=wrap;html=1;" value="IWavExporter" vertex="1">
           <mxGeometry height="40" width="150" x="985" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="F" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=#F5F5F5;whiteSpace=wrap;html=1;" value="Файловая система" vertex="1">
+        <mxCell id="F" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;strokeColor=#333333;fillColor=none;whiteSpace=wrap;html=1;" value="Файловая система" vertex="1">
           <mxGeometry height="40" width="150" x="1185" y="40" as="geometry" />
         </mxCell>
         <mxCell id="e2" edge="1" parent="1" style="strokeColor=#333333;dashed=1;dashPattern=6 4;endArrow=none;html=1;" value="">
@@ -229,9 +229,15 @@
         <mxCell id="XzNirXG4DijlNHjaWGmf-1" parent="1" style="shape=umlDestroy;html=1;strokeWidth=2;strokeColor=#000000;" value="" vertex="1">
           <mxGeometry height="20" width="20" x="100" y="990" as="geometry" />
         </mxCell>
-              <mxCell id="destroyV" parent="1" style="shape=umlDestroy;html=1;strokeWidth=2;strokeColor=#000000;" value="" vertex="1"><mxGeometry height="20" width="20" x="570" y="225" as="geometry"/></mxCell>
-        <mxCell id="destroyS" parent="1" style="shape=umlDestroy;html=1;strokeWidth=2;strokeColor=#000000;" value="" vertex="1"><mxGeometry height="20" width="20" x="810" y="550" as="geometry"/></mxCell>
-        <mxCell id="destroyW" parent="1" style="shape=umlDestroy;html=1;strokeWidth=2;strokeColor=#000000;" value="" vertex="1"><mxGeometry height="20" width="20" x="1050" y="920" as="geometry"/></mxCell>
+        <mxCell id="destroyV" parent="1" style="shape=umlDestroy;html=1;strokeWidth=2;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="570" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="destroyS" parent="1" style="shape=umlDestroy;html=1;strokeWidth=2;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="810" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="destroyW" parent="1" style="shape=umlDestroy;html=1;strokeWidth=2;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="1050" y="920" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
