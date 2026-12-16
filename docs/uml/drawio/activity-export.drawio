@@ -1,32 +1,20 @@
 <mxfile host="Electron" agent="Claude">
   <diagram id="activity-export" name="Activity">
-    <mxGraphModel dx="1991" dy="1393" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+    <mxGraphModel dx="732" dy="1625" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="v2" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=default;strokeColor=#333333;fontStyle=1;whiteSpace=wrap;html=1;fillColor=none;labelBackgroundColor=none;" value="Пользователь" vertex="1">
           <mxGeometry height="30" width="220" x="40" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="v3" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=default;strokeColor=#333333;whiteSpace=wrap;html=1;fillColor=none;labelBackgroundColor=none;" value="" vertex="1">
-          <mxGeometry height="1200" width="220" x="40" y="50" as="geometry" />
-        </mxCell>
         <mxCell id="v4" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=default;strokeColor=#333333;fontStyle=1;whiteSpace=wrap;html=1;fillColor=none;labelBackgroundColor=none;" value="Приложение" vertex="1">
           <mxGeometry height="30" width="440" x="260" y="20" as="geometry" />
-        </mxCell>
-        <mxCell id="v5" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=default;strokeColor=#333333;whiteSpace=wrap;html=1;fillColor=none;labelBackgroundColor=none;" value="" vertex="1">
-          <mxGeometry height="1200" width="440" x="260" y="50" as="geometry" />
         </mxCell>
         <mxCell id="v6" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=default;strokeColor=#333333;fontStyle=1;whiteSpace=wrap;html=1;fillColor=none;labelBackgroundColor=none;" value="Ядро" vertex="1">
           <mxGeometry height="30" width="220" x="700" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="v7" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=default;strokeColor=#333333;whiteSpace=wrap;html=1;fillColor=none;labelBackgroundColor=none;" value="" vertex="1">
-          <mxGeometry height="1200" width="220" x="700" y="50" as="geometry" />
-        </mxCell>
         <mxCell id="v8" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=default;strokeColor=#333333;fontStyle=1;whiteSpace=wrap;html=1;fillColor=none;labelBackgroundColor=none;" value="Файловая система" vertex="1">
           <mxGeometry height="30" width="220" x="920" y="20" as="geometry" />
-        </mxCell>
-        <mxCell id="v9" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=default;strokeColor=#333333;whiteSpace=wrap;html=1;fillColor=none;labelBackgroundColor=none;" value="" vertex="1">
-          <mxGeometry height="1200" width="220" x="920" y="50" as="geometry" />
         </mxCell>
         <mxCell id="i" parent="1" style="strokeColor=#333333;ellipse;shape=ellipse;perimeter=ellipsePerimeter;html=1;fillColor=#000000;fontColor=default;labelBackgroundColor=none;" value="" vertex="1">
           <mxGeometry height="24" width="24" x="138" y="78" as="geometry" />
