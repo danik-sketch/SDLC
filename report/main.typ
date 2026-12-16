@@ -5,57 +5,48 @@
 #show: template
 
 #show figure.caption: set text(hyphenate: false)
+#show raw.where(block: true): set text(size: 10pt)
+
+#outline()
 
 #include "document/report.typ"
 
 #appendix(
   "обязательное",
-  "Диаграмма вариантов использования"
-) <use-case-diagram>
+  "Диаграмма классов"
+) <class-diagram>
 
 #figure(
-  image("../docs/uml/img/usecase-overview.png", width: 16.5cm),
-  caption: [Диаграмма вариантов использования приложения «Retro SFX Lab»],
+  rotate(-90deg, reflow: true, image("../docs/uml/pdf/class-diagram.drawio.pdf", width: 21.5cm)),
+  caption: [Диаграмма классов приложения «Retro SFX Lab»],
 )
 
 #appendix(
   "обязательное",
-  "Диаграмма активности"
-) <activity-diagram>
+  "Диаграмма компонентов"
+) <component>
 
 #figure(
-  image("../docs/uml/img/activity-export.png", width: 13cm),
-  caption: [Диаграмма активности: экспорт WAV],
+  rotate(-90deg, reflow: true, image("../docs/uml/pdf/component-overview.drawio.pdf", width: 20cm)),
+  caption: [Диаграмма компонентов приложения «Retro SFX Lab»],
 )
 
 #appendix(
   "обязательное",
-  "Диаграмма состояний"
-) <status-diagram>
+  "Диаграмма развёртывания"
+) <deployment>
 
 #figure(
-  image("../docs/uml/img/state-player.png", width: 16.5cm),
-  caption: [Диаграмма состояний: жизненный цикл проигрывателя],
+  image("../docs/uml/pdf/deployment-overview.drawio.pdf", width: 16.5cm),
+  caption: [Диаграмма развёртывания приложения «Retro SFX Lab»],
 )
 
 #appendix(
   "обязательное",
-  "Диаграмма последовательности"
-) <sequence-diagram>
-
-#figure(
-  image("../docs/uml/img/sequence-export.png", width: 16.5cm),
-  caption: [Диаграмма последовательности: экспорт WAV],
+  "Протокол архитектурного решения"
 )
-
-#appendix(
-  "обязательное",
-  "Листинг исходного кода"
-)
-
-Редактируемые исходники диаграмм (draw.io) находятся в каталоге `docs/uml/drawio`; ниже приведён протокол архитектурного решения.
 
 #source-text(
-  path("../adr/0008-uml-dynamic-modeling-drawio.md"),
-  "Файл 0008-uml-dynamic-modeling-drawio.md",
+  path("../adr/0009-uml-static-modeling-drawio.md"),
+  "Файл 0009-uml-static-modeling-drawio.md",
 )
