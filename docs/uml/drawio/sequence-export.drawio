@@ -154,8 +154,8 @@
         <mxCell id="e24" edge="1" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;fontSize=11;strokeColor=#333333;html=1;endArrow=open;endFill=0;endSize=7;dashed=1;labelBackgroundColor=none;" value="float[] samples">
           <mxGeometry relative="1" as="geometry">
             <mxPoint y="-10" as="offset" />
-            <mxPoint x="814" y="-610" as="sourcePoint" />
-            <mxPoint x="346" y="-610" as="targetPoint" />
+            <mxPoint x="814" y="540" as="sourcePoint" />
+            <mxPoint x="346" y="540" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e25" edge="1" parent="1" style="fontFamily=Helvetica;fontSize=12;fontColor=#1a1a1a;fontSize=11;strokeColor=#333333;html=1;endArrow=block;endFill=1;endSize=7;labelBackgroundColor=none;" value="Write(stream, samples, sampleRate)">
