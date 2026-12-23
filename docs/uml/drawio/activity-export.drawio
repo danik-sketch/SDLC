@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Claude">
   <diagram id="activity-export" name="Activity">
-    <mxGraphModel dx="2788" dy="1950" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+    <mxGraphModel dx="1991" dy="1393" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -145,11 +145,10 @@
             <mxPoint x="1030" y="850" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Vslob0GHTsXoTq3-5kuh-1" edge="1" parent="1" source="a4" style="fontFamily=Helvetica;fontSize=12;fontColor=default;fontSize=11;strokeColor=#333333;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;endSize=8;labelBackgroundColor=none;endArrow=block;endFill=1;endSize=6;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+        <mxCell id="Vslob0GHTsXoTq3-5kuh-1" edge="1" parent="1" source="a4" style="fontFamily=Helvetica;fontSize=12;fontColor=default;fontSize=11;strokeColor=#333333;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;endSize=8;labelBackgroundColor=none;endArrow=block;endFill=1;endSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="590" y="504" />
-              <mxPoint x="680" y="504" />
+              <mxPoint x="680" y="450" />
               <mxPoint x="680" y="114" />
             </Array>
             <mxPoint x="590" y="504" as="sourcePoint" />
