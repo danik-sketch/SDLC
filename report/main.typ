@@ -14,7 +14,7 @@
 ) <use-case-diagram>
 
 #figure(
-  image("../docs/uml/img/usecase-overview.png", width: 16.5cm),
+  image("../docs/img/usecase-overview.png", width: 16.5cm),
   caption: [Диаграмма вариантов использования приложения «Retro SFX Lab»],
 )
 
@@ -24,7 +24,7 @@
 ) <activity-diagram>
 
 #figure(
-  image("../docs/uml/img/activity-export.png", width: 13cm),
+  image("../docs/img/activity-export.png", width: 13cm),
   caption: [Диаграмма активности: экспорт WAV],
 )
 
@@ -34,7 +34,7 @@
 ) <status-diagram>
 
 #figure(
-  image("../docs/uml/img/state-player.png", width: 16.5cm),
+  image("../docs/img/state-player.png", width: 16.5cm),
   caption: [Диаграмма состояний: жизненный цикл проигрывателя],
 )
 
@@ -44,7 +44,7 @@
 ) <sequence-diagram>
 
 #figure(
-  image("../docs/uml/img/sequence-export.png", width: 16.5cm),
+  image("../docs/img/sequence-export.png", width: 16.5cm),
   caption: [Диаграмма последовательности: экспорт WAV],
 )
 
@@ -53,7 +53,7 @@
   "Листинг исходного кода"
 )
 
-Редактируемые исходники диаграмм (draw.io) находятся в каталоге `docs/uml/drawio`; ниже приведён протокол архитектурного решения.
+Редактируемые исходники диаграмм (draw.io) находятся в каталоге `docs/drawio`; ниже приведён протокол архитектурного решения.
 
 #source-text(
   path("../adr/0008-uml-dynamic-modeling-drawio.md"),
