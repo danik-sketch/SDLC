@@ -4,9 +4,9 @@
 
 ## Диаграмма вариантов использования
 
-![Диаграмма вариантов использования](img/usecase-overview.png)
+![Диаграмма вариантов использования](img/lab5/usecase-overview.png)
 
-Редактируемый исходник диаграммы: [drawio/usecase-overview.drawio](drawio/usecase-overview.drawio) (draw.io).
+Редактируемый исходник диаграммы: [drawio/lab5/usecase-overview.drawio](drawio/lab5/usecase-overview.drawio) (draw.io).
 
 Правила построения:
 - актёры находятся вне границы системы, связи между актёрами не моделируются;

@@ -17,7 +17,7 @@
 ) <class-diagram>
 
 #figure(
-  rotate(-90deg, reflow: true, image("../docs/pdf/class-diagram.drawio.pdf", width: 21.5cm)),
+  rotate(-90deg, reflow: true, image("../docs/pdf/lab6/class-diagram.drawio.pdf", width: 21.5cm)),
   caption: [Диаграмма классов приложения «Retro SFX Lab»],
 )
 
@@ -27,7 +27,7 @@
 ) <component>
 
 #figure(
-  rotate(-90deg, reflow: true, image("../docs/pdf/component-overview.drawio.pdf", width: 20cm)),
+  rotate(-90deg, reflow: true, image("../docs/pdf/lab6/component-overview.drawio.pdf", width: 20cm)),
   caption: [Диаграмма компонентов приложения «Retro SFX Lab»],
 )
 
@@ -37,16 +37,6 @@
 ) <deployment>
 
 #figure(
-  image("../docs/pdf/deployment-overview.drawio.pdf", width: 16.5cm),
+  image("../docs/pdf/lab6/deployment-overview.drawio.pdf", width: 16.5cm),
   caption: [Диаграмма развёртывания приложения «Retro SFX Lab»],
-)
-
-#appendix(
-  "обязательное",
-  "Протокол архитектурного решения"
-)
-
-#source-text(
-  path("../adr/0009-uml-static-modeling-drawio.md"),
-  "Файл 0009-uml-static-modeling-drawio.md",
 )
